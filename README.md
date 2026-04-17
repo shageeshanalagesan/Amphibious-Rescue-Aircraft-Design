@@ -47,7 +47,7 @@ A specialized twin-engine amphibious rescue aircraft designed for remote area se
 
 - **Course:** AERO321 - Aerospace Engineering Design 3
 - **Institution:** University of Liverpool, School of Engineering
-- **Year:** 2024
+- **Year:** 2025
 - **Project Type:** Comprehensive Aircraft Design
 
 ### Design Challenge
@@ -1757,7 +1757,7 @@ Tertiary: Government Services
 - **Module Title:** Aerospace Engineering Design 3
 - **Institution:** University of Liverpool
 - **School:** School of Engineering
-- **Year:** 2024
+- **Year:** 2025
 - **Duration:** Full academic year project
 
 **Learning Outcomes Demonstrated:**
@@ -1974,7 +1974,7 @@ This amphibious rescue aircraft design project successfully demonstrates:
 
 ### 🌟 Excellence in Aerospace Design 🌟
 
-**University of Liverpool | School of Engineering | 2024**
+**University of Liverpool | School of Engineering | 2025**
 
 *Designing the future of remote area rescue operations*
 
